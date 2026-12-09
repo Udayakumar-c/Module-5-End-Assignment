@@ -1,0 +1,28 @@
+{
+  "name": "module-5-end-assignment",
+  "version": "1.0.0",
+  "description": "Module-End Assignment 5 - Playwright UI automation, API testing, network mocking, request chaining, CI/CD and AI-assisted testing",
+  "scripts": {
+    "test": "playwright test --project=ui --project=api",
+    "test:ui": "playwright test --project=ui",
+    "test:api": "playwright test --project=api",
+    "test:p1": "playwright test tests/ui/practical1-network-mocking.spec.ts",
+    "test:p2": "playwright test tests/api/practical2-booking-chaining.spec.ts",
+    "test:p4": "playwright test tests/api/practical4-query-params.spec.ts",
+    "test:q1": "playwright test tests/api/q1-negative-tests.spec.ts",
+    "test:q2": "playwright test tests/ui/q2-api-ui-integration.spec.ts",
+    "q5:fail": "playwright test --project=q5-debug --grep @before-fix",
+    "q5:fixed": "playwright test --project=q5-debug --grep @after-fix",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "author": "Udayakumar C",
+  "license": "ISC",
+  "devDependencies": {
+    "@faker-js/faker": "^9.0.0",
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^22.0.0",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.6.0"
+  }
+}

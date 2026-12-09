@@ -1,0 +1,49 @@
+{
+  "info": {
+    "name": "Module 5 - Practical 3 - Booking IDs by Query Params",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "https://restful-booker.herokuapp.com" }
+  ],
+  "item": [
+    {
+      "name": "GET Booking IDs by firstname & lastname",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status code is 200', () => pm.response.to.have.status(200));",
+              "pm.test('Response is JSON', () => pm.response.to.be.json);",
+              "const ids = pm.response.json();",
+              "pm.test('Response is an array of booking IDs', () => {",
+              "  pm.expect(ids).to.be.an('array');",
+              "  ids.forEach(item => pm.expect(item).to.have.property('bookingid'));",
+              "});",
+              "pm.test('Query params sent correctly', () => {",
+              "  pm.expect(pm.request.url.query.get('firstname')).to.eql('Mary');",
+              "  pm.expect(pm.request.url.query.get('lastname')).to.eql('Ericssson');",
+              "});",
+              "console.log('Retrieved booking IDs:', ids.map(i => i.bookingid));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Accept", "value": "application/json" }],
+        "url": {
+          "raw": "{{baseUrl}}/booking?firstname=Mary&lastname=Ericssson",
+          "host": ["{{baseUrl}}"],
+          "path": ["booking"],
+          "query": [
+            { "key": "firstname", "value": "Mary" },
+            { "key": "lastname", "value": "Ericssson" }
+          ]
+        }
+      }
+    }
+  ]
+}
