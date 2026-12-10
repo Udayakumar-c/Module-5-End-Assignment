@@ -1,6 +1,6 @@
 # Module-End Assignment 5
 **Advanced UI Automation, API Testing, Integration, CI/CD and AI-Assisted Testing**
-Author: Udayakumar C · Stack: Playwright · TypeScript · Faker · Postman · GitHub Actions
+ Stack: Playwright · TypeScript · Faker · Postman · GitHub Actions
 
 ---
 
