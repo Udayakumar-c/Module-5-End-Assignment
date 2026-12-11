@@ -36,6 +36,7 @@ test.describe('Q2 - API to UI integration', () => {
     await page.goto('/api-mocking/');
 
     await expect(page.getByText(addedFruit.name)).toBeVisible();   // reflected in UI
+    await page.getByText(addedFruit.name).scrollIntoViewIfNeeded();
     await page.screenshot({ path: 'test-results/q2-integration.png', fullPage: true });
   });
 });
