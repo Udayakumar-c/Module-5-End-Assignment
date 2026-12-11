@@ -1,6 +1,6 @@
 # Q4 – AI-Assisted Test Engineering
 
-**AI tool used:** Claude (Anthropic)
+
 **Target script:** Practical 2 (API request chaining) and Practical 4 (`APIHelper.ts` + Faker)
 
 ---

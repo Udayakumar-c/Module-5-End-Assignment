@@ -77,9 +77,13 @@ Then **Actions** tab → *Playwright Tests (UI + API)* → download the `playwri
 
 ## Evidence checklist (`evidence/` folder)
 
-- [ ] `p1-run.png`, `p2-run.png` (with booking ID in console), `p4-run.png`
-- [ ] `p3-postman-params.png`, `p3-postman-response.png`
-- [ ] `q1-negative.png`, `q2-integration.png`
-- [ ] `q3-actions-green.png`
-- [ ] `q4-final-run.png`
-- [ ] `q5-failure.png`, `q5-after-fix.png`
+- [x] Practical 1: `P1-01_Test_Execution.png`, `P1-02_HTML report.png`, `P1-03_Mock_Data.png`, `Practical1_HTML_Report/`
+- [x] Practical 2: `P2_01_Test_Execution.png`, `P2_02_HTML report.png`, `P2-03_Booking_ID.png`
+- [x] Practical 3: `P3_01_Postman_Query_Params.png`, `P3_02_Postman_Query_Params.png`, `P3_03_Postman_Booking_ID_Verification.png`
+- [x] Practical 4: `P4_01_Test_Execution.png`, `P4_02_HTML report.png`, `P4_03_POST_Request_Response.png`, `P4_04_GET_Booking_ID_Verification.png`
+- [x] Practical 5: `P5_01_Test_Execution.png`, `P5_02_HTML report.png`, `Practical_04_05_Terminal_Test_Results.png`
+- [x] Q1: `Q1_01_Test_Execution.png`, `Q1_02_HTML_Report.png`
+- [x] Q2: `Q2_01_Test_Execution.png`, `Q2_02_HTML_Report.png`, `Q2_03_API_UI_Match.png`, `Q2_04_Added_Fruit_In_UI.png`
+- [x] Q3: `Q3_01_Actions_Run_List.png`, `Q3_02_Run_Summary_Success.png`, `Q3_03_Job_Steps_Passed.png`, `Q3_04_Test_Log_Passed.png`, `Q3_05_Secrets_Configured.png`
+- [x] Q4: `Q4_01_AI_Prompt.png`, `Q4_02_Final_Run.png`, `Q4_03_Final_HTML_Report.png`
+- [x] Q5: `Q5_01_Failure_Terminal.png`, `Q5_02_Before_Fix_Report.png`, `Q5_03_Before_Fix_Trace_Viewer.png`, `Q5_04_Before_Fix_Trace_Viewer.png`, `Q5_05_After_Fix_Passed_Report.png`, `Q5_06_After_Fix_Mocked_UI.png`, `Q5_07_After_Fix_Terminal.png`
